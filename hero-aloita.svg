@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#071a4d"/>
+      <stop offset="1" stop-color="#0d2a78"/>
+    </linearGradient>
+    <linearGradient id="blueg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f86ff"/>
+      <stop offset="1" stop-color="#1f5eff"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a9c3ff"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16419f"/>
+      <stop offset="1" stop-color="#0b2468"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="700" fill="url(#bg)"/>
+<g transform="translate(190 360) scale(0.8) translate(-300 -360)"><g transform="translate(290,350) rotate(38)">
+    <path d="M-30 90 q-4 40 6 60 q24 -10 24 -50 q0 40 24 50 q10 -20 6 -60 z" fill="#8fb2ff" opacity="0.9"/>
+    <path d="M0 -140 C58 -84 58 28 36 82 H-36 C-58 28 -58 -84 0 -140 Z" fill="#f3f7ff"/>
+    <polygon points="-36,28 -78,92 -36,78" fill="#5b8cff"/>
+    <polygon points="36,28 78,92 36,78" fill="#5b8cff"/>
+    <circle cx="0" cy="-48" r="22" fill="#1f5eff" stroke="#cfe0ff" stroke-width="6"/>
+    <rect x="-36" y="56" width="72" height="12" fill="#cfe0ff"/>
+  </g></g><g transform="translate(1410 350) scale(0.8) translate(-1290 -350)"><rect x="1070" y="470" width="76" height="60" rx="10" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2"/><text x="1108" y="514" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="30" fill="#ffffff">1</text><rect x="1150" y="418" width="76" height="112" rx="10" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2"/><text x="1188" y="462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="30" fill="#ffffff">2</text><rect x="1230" y="366" width="76" height="164" rx="10" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2"/><text x="1268" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="30" fill="#ffffff">3</text><rect x="1310" y="314" width="76" height="216" rx="10" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2"/><text x="1348" y="358" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="30" fill="#ffffff">4</text><rect x="1390" y="262" width="76" height="268" rx="10" fill="url(#blueg)" fill-opacity="1" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2"/><text x="1428" y="306" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="30" fill="#ffffff">5</text><g><line x1="1448" y1="270" x2="1448" y2="170" stroke="#f3f7ff" stroke-width="6" stroke-linecap="round"/><polygon points="1450,172 1500,192 1450,214" fill="#8fb2ff"/></g></g>
+</svg>

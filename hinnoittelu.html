@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hinnoittelu ja laskutus – Pienyrittäjän aloitusopas</title>
+  <meta name="description" content="Tuntihinnan laskenta, laskupohjat ja maksuehdot, jotka suojaavat sinua.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#sisalto">Siirry sisältöön</a>
+
+  <main id="sisalto">
+
+    <!-- Banneri -->
+    <header class="banner banner-sub">
+      <div class="container hero-top">
+        <div class="hero-head">
+          <p class="site-link"><a href="index.html">Pienyrittäjän aloitusopas</a></p>
+          <h1 class="site-title">Hinnoittelu ja laskutus</h1>
+          <p class="tagline">Laske tuntihintasi, tee selkeä lasku ja suojaa itsesi maksuehdoilla.</p>
+        </div>
+
+        <!-- Valikko bannerin oikeassa yläkulmassa -->
+        <div class="menu">
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="valikko">
+            <span class="nav-toggle-label">Valikko</span>
+            <span class="burger" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </span>
+          </button>
+
+          <nav id="valikko" class="main-nav" aria-label="Päävalikko">
+            <ul>
+              <li><a href="index.html">Etusivu</a></li>
+              <li><a href="aloita-tasta.html">Aloita tästä</a></li>
+              <li><a href="aiheet.html" class="is-current">Aiheet</a></li>
+              <li><a href="tarkistuslista.html">Tarkistuslista</a></li>
+              <li><a href="ukk.html">Usein kysyttyä</a></li>
+              <li class="nav-cta"><a href="uutiskirje.html" class="btn">Tilaa viikon vinkki</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container narrow prose">
+
+        <div class="calc" id="hintalaskuri">
+          <h2>Tuntihinnan laskuri</h2>
+          <p>Arvioi, kuinka paljon sinun pitää laskuttaa tunnilta, jotta jää haluamasi nettotulo. Tulos on suuntaa antava ja ilman arvonlisäveroa.</p>
+          <form class="calc-form" novalidate>
+            <div class="calc-grid">
+              <div class="field">
+                <label for="c-netto">Tavoitteesi nettotulo kuukaudessa (€)</label>
+                <input id="c-netto" type="number" inputmode="decimal" min="0" step="10" value="800">
+              </div>
+              <div class="field">
+                <label for="c-kulut">Yrityksen kulut kuukaudessa (€)</label>
+                <input id="c-kulut" type="number" inputmode="decimal" min="0" step="10" value="100">
+              </div>
+              <div class="field">
+                <label for="c-vero">Varaus veroille ja vakuutuksille (%)</label>
+                <input id="c-vero" type="number" inputmode="decimal" min="0" max="99" step="1" value="30">
+              </div>
+              <div class="field">
+                <label for="c-tunnit">Laskutettavat tunnit kuukaudessa</label>
+                <input id="c-tunnit" type="number" inputmode="decimal" min="1" step="1" value="30">
+              </div>
+            </div>
+          </form>
+          <div class="calc-result" aria-live="polite">
+            <p>Tuntihintasi vähintään</p>
+            <p class="calc-value" id="c-tulos">–</p>
+            <p id="c-lisa"></p>
+          </div>
+        </div>
+
+        <h2>Muista laskea mukaan laskuttamaton työ</h2>
+        <p>Kaikkea aikaa ei voi laskuttaa. Tarjousten tekeminen, asiakaspalvelu, kirjanpito ja oman osaamisen kehittäminen vievät usein merkittävän osan ajastasi. Siksi laskutettavia tunteja on kuukaudessa selvästi vähemmän kuin tekemääsi työtunteja.</p>
+
+        <h2>Mitä laskulla pitää näkyä</h2>
+        <ul>
+          <li>Myyjän nimi, yhteystiedot ja Y-tunnus</li>
+          <li>Ostajan nimi ja yhteystiedot</li>
+          <li>Laskun päiväys, numero ja eräpäivä</li>
+          <li>Selkeä kuvaus myydystä palvelusta tai tuotteesta ja sen hinta</li>
+          <li>Arvonlisäverotiedot, jos olet arvonlisäverovelvollinen</li>
+          <li>Maksuehto ja tiedot viivästyskorosta</li>
+        </ul>
+
+        <h2>Käytännön vinkit</h2>
+        <ul>
+          <li>Sovi hinta ja työn laajuus kirjallisesti ennen aloittamista.</li>
+          <li>Laskuta pian työn valmistumisen jälkeen, ja pidempiin töihin voit käyttää osalaskutusta.</li>
+          <li>Pidä laskupohja valmiina, jotta laskutus ei jää viime tippaan.</li>
+        </ul>
+
+      <aside class="callout">
+        <strong>Laskurista</strong>
+        <p>Laskuri ei korvaa kirjanpitäjän tai verottajan neuvoja. Käytä sitä lähtökohtana, ja tarkista veroprosentti ja vakuutukset omalla kohdallasi.</p>
+      </aside>
+
+      <aside class="callout callout-sources">
+        <strong>Tarkista ajantasaiset tiedot</strong>
+        <p>Säännöt, rajat ja maksut muuttuvat. Varmista voimassa oleva tieto viranomaiselta:</p>
+        <ul>
+        <li><a href="https://www.vero.fi" target="_blank" rel="noopener">Verohallinto (vero.fi)</a></li>
+        </ul>
+      </aside>
+      </div>
+    </section>
+
+    <section class="section section-white" aria-label="Siirry toiselle sivulle">
+      <div class="container narrow">
+        <nav class="page-nav" aria-label="Aiheiden välillä">
+          <a class="prev" href="opintotuki.html"><small>← Edellinen</small>Opintotuki ja tulorajat</a>
+          <a class="next" href="markkinointi.html"><small>Seuraava →</small>Markkinointi ja asiakkaat</a>
+        </nav>
+        <p class="more"><a class="btn btn-outline" href="aiheet.html">Kaikki aiheet</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Alatunniste -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-mark" aria-hidden="true">P</span>
+          <span class="logo-text">Pienyrittäjän <strong>aloitusopas</strong></span>
+        </a>
+        <p>Opas opiskelijoille, jotka aloittavat sivutoimisen yrittäjyyden.</p>
+      </div>
+      <nav aria-label="Alatunnisteen linkit">
+        <h2>Sivusto</h2>
+        <ul>
+          <li><a href="aloita.html">Aloita tästä</a></li>
+          <li><a href="aiheet.html">Aiheet</a></li>
+          <li><a href="tarkistuslista.html">Tarkistuslista</a></li>
+          <li><a href="ukk.html">Usein kysyttyä</a></li>
+          <li><a href="uutiskirje.html">Uutiskirje</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Viranomaislinkit">
+        <h2>Hyödyllisiä sivuja</h2>
+        <ul>
+          <li><a href="https://www.prh.fi" target="_blank" rel="noopener">Patentti- ja rekisterihallitus</a></li>
+          <li><a href="https://www.vero.fi" target="_blank" rel="noopener">Verohallinto</a></li>
+          <li><a href="https://www.kela.fi" target="_blank" rel="noopener">Kela</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Pienyrittäjän aloitusopas. Sivuston tiedot ovat yleisluonteisia eivätkä korvaa viranomaisten tai asiantuntijoiden neuvoja.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+
+</body>
+</html>

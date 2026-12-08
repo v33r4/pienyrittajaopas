@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aloita tästä – Pienyrittäjän aloitusopas</title>
+  <meta name="description" content="Viisi askelta ideasta ensimmäiseen asiakkaaseen sivutoimiselle opiskelijayrittäjälle.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#sisalto">Siirry sisältöön</a>
+
+  <main id="sisalto">
+
+    <!-- Banneri -->
+    <header class="banner banner-sub" style="--hero-img: url('officepic.jpg')">
+      <div class="container hero-top">
+        <div class="hero-head">
+          <p class="site-link"><a href="index.html">Pienyrittäjän aloitusopas</a></p>
+          <h1 class="site-title">Aloita tästä</h1>
+          <p class="tagline">Viisi pientä askelta ensimmäiseen asiakkaaseen.</p>
+        </div>
+
+        <!-- Valikko bannerin oikeassa yläkulmassa -->
+        <div class="menu">
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="valikko">
+            <span class="nav-toggle-label">Valikko</span>
+            <span class="burger" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </span>
+          </button>
+
+          <nav id="valikko" class="main-nav" aria-label="Päävalikko">
+            <ul>
+              <li><a href="index.html">Etusivu</a></li>
+              <li><a href="aloita.html" aria-current="page">Aloita tästä</a></li>
+              <li><a href="aiheet.html">Aiheet</a></li>
+              <li><a href="tarkistuslista.html">Tarkistuslista</a></li>
+              <li><a href="ukk.html">Usein kysyttyä</a></li>
+              <li class="nav-cta"><a href="uutiskirje.html" class="btn">Tilaa viikon vinkki</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Viisi askelta</p>
+          <h2>Etene omaan tahtiisi</h2>
+          <p class="section-intro">Jokaisessa vaiheessa on lyhyt ohje ja linkki syvempään tietoon.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step-number">1</span>
+            <div>
+              <h3>Keksi ja testaa idea</h3>
+              <p>Mieti, missä olet hyvä ja mistä ihmiset ovat valmiita maksamaan. Kokeile ideaa ensin pienesti tuttujen kanssa, ennen kuin sijoitat mitään. Kysy itseltäsi: kuka tarvitsee tätä, ja olisiko hän valmis maksamaan siitä?</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-number">2</span>
+            <div>
+              <h3>Valitse yritysmuoto</h3>
+              <p>Useimmille opiskelijoille sopii aluksi toiminimi tai kevytyrittäjyys. Vertaa vaihtoehtoja ja valitse se, joka tuntuu omalta. Jos päädyt toiminimeen, seuraavaksi tehdään perustamisilmoitus.</p>
+              <p><a class="card-link" href="yritysmuoto.html">Yritysmuodon valinta <span aria-hidden="true">→</span></a> · <a class="card-link" href="perustaminen.html">Perustaminen ja ilmoitukset <span aria-hidden="true">→</span></a></p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-number">3</span>
+            <div>
+              <h3>Selvitä verot ja tulorajat</h3>
+              <p>Yritystulo vaikuttaa verotukseen ja voi vaikuttaa opintotukeen. Tarkista ajantasaiset rajat Kelalta ja Verohallinnolta ennen ensimmäistä laskua.</p>
+              <p><a class="card-link" href="verot.html">Verot ja arvonlisävero <span aria-hidden="true">→</span></a> · <a class="card-link" href="opintotuki.html">Opintotuki ja tulorajat <span aria-hidden="true">→</span></a></p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-number">4</span>
+            <div>
+              <h3>Hinnoittele palvelusi</h3>
+              <p>Laske tuntihinta niin, että mukana ovat verot, vakuutukset, työvälineet ja se aika, jota et voi laskuttaa.</p>
+              <p><a class="card-link" href="hinnoittelu.html">Hinnoittelu ja laskutus <span aria-hidden="true">→</span></a></p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-number">5</span>
+            <div>
+              <h3>Hanki ensimmäinen asiakas</h3>
+              <p>Kerro ideastasi omalle verkostollesi, tee yksinkertainen esittelysivu ja pyydä ensimmäiseltä asiakkaalta suositus.</p>
+              <p><a class="card-link" href="markkinointi.html">Markkinointi ja asiakkaat <span aria-hidden="true">→</span></a></p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section-band">
+      <div class="container band-inner">
+        <p class="band-text">Kun olet käynyt askeleet läpi, tarkista tarkistuslistasta, ettei mikään jäänyt auki.</p>
+        <p class="more"><a class="btn btn-outline" href="tarkistuslista.html">Siirry tarkistuslistaan</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Alatunniste -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-mark" aria-hidden="true">P</span>
+          <span class="logo-text">Pienyrittäjän <strong>aloitusopas</strong></span>
+        </a>
+        <p>Opas opiskelijoille, jotka aloittavat sivutoimisen yrittäjyyden.</p>
+      </div>
+      <nav aria-label="Alatunnisteen linkit">
+        <h2>Sivusto</h2>
+        <ul>
+          <li><a href="aloita.html">Aloita tästä</a></li>
+          <li><a href="aiheet.html">Aiheet</a></li>
+          <li><a href="tarkistuslista.html">Tarkistuslista</a></li>
+          <li><a href="ukk.html">Usein kysyttyä</a></li>
+          <li><a href="uutiskirje.html">Uutiskirje</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Viranomaislinkit">
+        <h2>Hyödyllisiä sivuja</h2>
+        <ul>
+          <li><a href="https://www.prh.fi" target="_blank" rel="noopener">Patentti- ja rekisterihallitus</a></li>
+          <li><a href="https://www.vero.fi" target="_blank" rel="noopener">Verohallinto</a></li>
+          <li><a href="https://www.kela.fi" target="_blank" rel="noopener">Kela</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Pienyrittäjän aloitusopas. Sivuston tiedot ovat yleisluonteisia eivätkä korvaa viranomaisten tai asiantuntijoiden neuvoja.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+
+</body>
+</html>
